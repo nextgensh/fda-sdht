@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDA sDHT Cleared Device List 2014&#x2013;2025</title>
+  <meta name="description" content="Complete archival list of FDA-cleared sensor-based digital health technologies (sDHTs) from 2014 to 2025, including wearables, CGMs, biosensors, and remote patient monitoring devices.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f6f8fa;
+      color: #24292f;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #0d1117;
+      color: #e6edf3;
+      padding: 24px 32px;
+      border-bottom: 1px solid #30363d;
+    }
+
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.875rem;
+      color: #8b949e;
+    }
+
+    header a { color: #58a6ff; text-decoration: none; }
+    header a:hover { text-decoration: underline; }
+
+    .badge {
+      display: inline-block;
+      background: #238636;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 12px;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    .notice {
+      background: #ddf4ff;
+      border: 1px solid #54aeff;
+      border-radius: 6px;
+      padding: 12px 20px;
+      margin: 20px 32px;
+      font-size: 0.875rem;
+      color: #0550ae;
+    }
+
+    .container { padding: 0 32px 40px; }
+
+    .controls {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin: 16px 0;
+      flex-wrap: wrap;
+    }
+
+    .controls input {
+      padding: 6px 12px;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      width: 300px;
+      background: #fff;
+    }
+
+    .controls input:focus {
+      outline: none;
+      border-color: #0969da;
+      box-shadow: 0 0 0 3px rgba(9,105,218,0.15);
+    }
+
+    .controls select {
+      padding: 6px 12px;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      background: #fff;
+    }
+
+    .count {
+      font-size: 0.875rem;
+      color: #57606a;
+      margin-left: auto;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      border: 1px solid #d0d7de;
+      border-radius: 6px;
+      background: #fff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+
+    thead th {
+      background: #f6f8fa;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #57606a;
+      border-bottom: 1px solid #d0d7de;
+      cursor: pointer;
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    thead th:hover { background: #eef1f4; }
+    thead th.sort-asc::after { content: " ↑"; }
+    thead th.sort-desc::after { content: " ↓"; }
+
+    tbody tr.odd  { background: #fff; }
+    tbody tr.even { background: #f6f8fa; }
+    tbody tr:hover { background: #eef6ff; }
+
+    td {
+      padding: 9px 14px;
+      border-bottom: 1px solid #eaecef;
+      vertical-align: top;
+    }
+
+    td:first-child {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      color: #57606a;
+      font-size: 0.82rem;
+    }
+
+    td a {
+      color: #0969da;
+      text-decoration: none;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.8rem;
+    }
+
+    td a:hover { text-decoration: underline; }
+
+    .panel-tag {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .panel-cardiovascular   { background: #ffeef0; color: #cf222e; }
+    .panel-clinical         { background: #fff8c5; color: #7d4e00; }
+    .panel-neurology        { background: #ddf4ff; color: #0550ae; }
+    .panel-anesthesiology   { background: #dafbe1; color: #1a7f37; }
+    .panel-radiology        { background: #f1f0ff; color: #5436da; }
+    .panel-ophthalmic       { background: #fff1e5; color: #953800; }
+    .panel-general          { background: #eafaf1; color: #1f6b3a; }
+    .panel-default          { background: #f6f8fa; color: #57606a; }
+
+    .product-code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.8rem;
+      color: #57606a;
+    }
+
+    tr.hidden { display: none; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.8rem;
+      color: #57606a;
+      border-top: 1px solid #d0d7de;
+      background: #f6f8fa;
+    }
+
+    footer a { color: #0969da; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>
+    FDA Sensor-Based Digital Health Technologies (sDHT)
+    <span class="badge">215 Devices</span>
+  </h1>
+  <p>
+    FDA-cleared sDHTs between 2014 and 2025 &mdash; sourced from
+    <a href="https://medtechspectrum.com/news/38/24543/fda-lists-200-sensor-based-digital-health-devices-cleared-between-20142025-redefining-remote-patient-monitoring.html"
+       target="_blank" rel="noopener">MedTech Spectrum (July 14, 2025)</a>.
+    Submission links go to the FDA 510(k) database.
+    This page is an archival snapshot preserved in case the original article changes.
+  </p>
+</header>
+
+<div class="notice">
+  <strong>Archival snapshot</strong> captured May 31, 2026 from
+  <a href="https://medtechspectrum.com/news/38/24543/fda-lists-200-sensor-based-digital-health-devices-cleared-between-20142025-redefining-remote-patient-monitoring.html"
+     target="_blank" rel="noopener">MedTech Spectrum</a>.
+  For the authoritative and most current data, visit the
+  <a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm" target="_blank" rel="noopener">FDA 510(k) Premarket Notification database</a>.
+</div>
+
+<div class="container">
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search devices, companies, product codes&hellip;" oninput="filterTable()">
+    <select id="panelFilter" onchange="filterTable()">
+      <option value="">All Panels</option>
+      <option value="Cardiovascular">Cardiovascular</option>
+      <option value="Clinical Chemistry">Clinical Chemistry</option>
+      <option value="Neurology">Neurology</option>
+      <option value="Anesthesiology">Anesthesiology</option>
+      <option value="Radiology">Radiology</option>
+      <option value="Ophthalmic">Ophthalmic</option>
+      <option value="General">General &amp; Plastic Surgery</option>
+    </select>
+    <span class="count" id="rowCount">Showing 215 of 215 devices</span>
+  </div>
+
+  <div class="table-wrapper">
+    <table id="deviceTable">
+      <thead>
+        <tr>
+          <th onclick="sortTable(0)">Date of Final Decision</th>
+          <th onclick="sortTable(1)">Submission No.</th>
+          <th onclick="sortTable(2)">Device</th>
+          <th onclick="sortTable(3)">Company</th>
+          <th onclick="sortTable(4)">Panel (Lead)</th>
+          <th onclick="sortTable(5)">Product Code</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+        <tr class="odd">
+          <td>05/05/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243603" target="_blank" rel="noopener">K243603</a></td>
+          <td>AeviceMD</td>
+          <td>Aevice Health Pte. Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DSH</td>
+        </tr>
+        <tr class="even">
+          <td>04/25/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K250153" target="_blank" rel="noopener">K250153</a></td>
+          <td>Neu Platform</td>
+          <td>Neuhealth Digital Ltd.</td>
+          <td>Neurology</td>
+          <td>GYD</td>
+        </tr>
+        <tr class="odd">
+          <td>04/09/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243214" target="_blank" rel="noopener">K243214</a></td>
+          <td>Dexcom G7 15 Day Continuous Glucose Monitoring System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="even">
+          <td>04/04/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243236" target="_blank" rel="noopener">K243236</a></td>
+          <td>WHOOP ECG (electrocardiogram) Feature (1.0)</td>
+          <td>Whoop, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="odd">
+          <td>04/03/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243305" target="_blank" rel="noopener">K243305</a></td>
+          <td>Masimo W1</td>
+          <td>Masimo Corporation</td>
+          <td>Cardiovascular</td>
+          <td>DPS</td>
+        </tr>
+        <tr class="even">
+          <td>03/21/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243185" target="_blank" rel="noopener">K243185</a></td>
+          <td>REMI Remote EEG Monitoring System</td>
+          <td>Epitel</td>
+          <td>Neurology</td>
+          <td>OMC</td>
+        </tr>
+        <tr class="odd">
+          <td>03/21/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K250106" target="_blank" rel="noopener">K250106</a></td>
+          <td>Signos Glucose Monitoring System</td>
+          <td>Signos, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>SAF</td>
+        </tr>
+        <tr class="even">
+          <td>03/19/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243092" target="_blank" rel="noopener">K243092</a></td>
+          <td>AcuPebble Ox (200)</td>
+          <td>Acurable Limited</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>03/14/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K241960" target="_blank" rel="noopener">K241960</a></td>
+          <td>DeepRESP</td>
+          <td>Nox Medical ehf</td>
+          <td>Neurology</td>
+          <td>OLZ</td>
+        </tr>
+        <tr class="even">
+          <td>03/07/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243515" target="_blank" rel="noopener">K243515</a></td>
+          <td>EpiWatch Monitoring System</td>
+          <td>EpiWatch, Inc.</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="odd">
+          <td>02/28/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242876" target="_blank" rel="noopener">K242876</a></td>
+          <td>Pulse Oximeter ( PO2, PO2A, PO2B)</td>
+          <td>Shenzhen Viatom Technology C</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>02/25/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233963" target="_blank" rel="noopener">K233963</a></td>
+          <td>Aulisa Oximeter Module (2nd Gen.) (GA-OM0007, GA-OM0008)</td>
+          <td>Taiwan Aulisa Medical Devices</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>02/20/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242447" target="_blank" rel="noopener">K242447</a></td>
+          <td>Falcon HST</td>
+          <td>Compumedics Limited</td>
+          <td>Neurology</td>
+          <td>OLV</td>
+        </tr>
+        <tr class="even">
+          <td>02/03/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243268" target="_blank" rel="noopener">K243268</a></td>
+          <td>TipTraQ (TTQ001)</td>
+          <td>PranaQ Pte. Ltd.</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>01/30/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233956" target="_blank" rel="noopener">K233956</a></td>
+          <td>Aulisa Infant Oximeter Module (2nd Gen.) (GA-OM0018)</td>
+          <td>Taiwan Aulisa Medical Devices</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>01/28/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K244027" target="_blank" rel="noopener">K244027</a></td>
+          <td>SANSA HSAT</td>
+          <td>Huxley Medical</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>01/14/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K241066" target="_blank" rel="noopener">K241066</a></td>
+          <td>BB-613-BPM</td>
+          <td>BioBeat Technologies Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="even">
+          <td>01/08/2025</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242290" target="_blank" rel="noopener">K242290</a></td>
+          <td>DormoTech NLab</td>
+          <td>DormoTech Medical LTD</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>12/09/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242508" target="_blank" rel="noopener">K242508</a></td>
+          <td>Verily Numetric Retinal Camera</td>
+          <td>Verily Life Sciences, LLC</td>
+          <td>Ophthalmic</td>
+          <td>HKI</td>
+        </tr>
+        <tr class="even">
+          <td>12/08/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240700" target="_blank" rel="noopener">K240700</a></td>
+          <td>HomeSleepTest (HST, HST REM+)</td>
+          <td>Somnomedics GMBH</td>
+          <td>Neurology</td>
+          <td>OLV</td>
+        </tr>
+        <tr class="odd">
+          <td>11/29/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K241090" target="_blank" rel="noopener">K241090</a></td>
+          <td>Evie Med Ring</td>
+          <td>Movano Inc. dba Movano Health</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>11/22/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242094" target="_blank" rel="noopener">K242094</a></td>
+          <td>Dreem 3S</td>
+          <td>Beacon Biosignals, Inc.</td>
+          <td>Neurology</td>
+          <td>OLZ</td>
+        </tr>
+        <tr class="odd">
+          <td>11/12/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242018" target="_blank" rel="noopener">K242018</a></td>
+          <td>UbiqVue&trade; 2A Multi-parameter System (UX2550)</td>
+          <td>LifeSignals, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>10/31/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240653" target="_blank" rel="noopener">K240653</a></td>
+          <td>SmartCardia 7L Platform (MCT)</td>
+          <td>SmartCardia SA</td>
+          <td>Cardiovascular</td>
+          <td>QYX</td>
+        </tr>
+        <tr class="odd">
+          <td>10/30/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240177" target="_blank" rel="noopener">K240177</a></td>
+          <td>Zio AT&reg; device (A100A1001)</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DSI</td>
+        </tr>
+        <tr class="even">
+          <td>10/21/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240029" target="_blank" rel="noopener">K240029</a></td>
+          <td>Zio AT&reg; device (A100A1001)</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QYX</td>
+        </tr>
+        <tr class="odd">
+          <td>10/17/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240408" target="_blank" rel="noopener">K240408</a></td>
+          <td>REMI-AI Rapid Detection Module (REMI-AI RDM)</td>
+          <td>Epitel, Inc</td>
+          <td>Neurology</td>
+          <td>OMB</td>
+        </tr>
+        <tr class="even">
+          <td>09/26/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K241101" target="_blank" rel="noopener">K241101</a></td>
+          <td>BioButton System</td>
+          <td>BioIntelliSense Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="odd">
+          <td>09/24/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240236" target="_blank" rel="noopener">K240236</a></td>
+          <td>Happy Ring Health Monitoring System</td>
+          <td>Happy Health Inc.</td>
+          <td>Cardiovascular</td>
+          <td>MWI</td>
+        </tr>
+        <tr class="even">
+          <td>09/13/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240929" target="_blank" rel="noopener">K240929</a></td>
+          <td>Sleep Apnea Notification Feature (SANF)</td>
+          <td>Apple Inc.</td>
+          <td>Anesthesiology</td>
+          <td>QZW</td>
+        </tr>
+        <tr class="odd">
+          <td>09/12/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN230081" target="_blank" rel="noopener">DEN230081</a></td>
+          <td>Hearing Aid Feature (HAF)</td>
+          <td>Apple Inc.</td>
+          <td>Ear Nose & Throat</td>
+          <td>SCR</td>
+        </tr>
+        <tr class="even">
+          <td>09/06/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231667" target="_blank" rel="noopener">K231667</a></td>
+          <td>Withings Sleep Rx</td>
+          <td>Withings</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>09/04/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240646" target="_blank" rel="noopener">K240646</a></td>
+          <td>DreamClear</td>
+          <td>SomnoMed Technologies Inc., d</td>
+          <td>Neurology</td>
+          <td>GWL</td>
+        </tr>
+        <tr class="even">
+          <td>08/28/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233827" target="_blank" rel="noopener">K233827</a></td>
+          <td>OxiWear</td>
+          <td>OxiWear, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>08/02/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240909" target="_blank" rel="noopener">K240909</a></td>
+          <td>Samsung ECG App v 1.3 (ECG)</td>
+          <td>Samsung Electronics Co., Ltd</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="even">
+          <td>07/24/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160007S047" target="_blank" rel="noopener">P160007/S047</a></td>
+          <td>Simplera&trade; System</td>
+          <td>MEDTRONIC MINIMED</td>
+          <td>Clinical Chemistry</td>
+          <td>PQF</td>
+        </tr>
+        <tr class="odd">
+          <td>07/15/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240285" target="_blank" rel="noopener">K240285</a></td>
+          <td>Huxley SANSA Home Sleep Apnea Test (1000-00)</td>
+          <td>Huxley Medical</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>06/17/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233987" target="_blank" rel="noopener">K233987</a></td>
+          <td>VERABAND&trade;</td>
+          <td>Arbor Medical Innovations, LLC</td>
+          <td>Neurology</td>
+          <td>LEL</td>
+        </tr>
+        <tr class="odd">
+          <td>06/07/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232804" target="_blank" rel="noopener">K232804</a></td>
+          <td>FibriCheck</td>
+          <td>Qompium nv</td>
+          <td>Cardiovascular</td>
+          <td>QME</td>
+        </tr>
+        <tr class="even">
+          <td>06/07/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233861" target="_blank" rel="noopener">K233861</a></td>
+          <td>Libre Rio Continuous Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care</td>
+          <td>Clinical Chemistry</td>
+          <td>SBH</td>
+        </tr>
+        <tr class="odd">
+          <td>06/03/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240251" target="_blank" rel="noopener">K240251</a></td>
+          <td>ANNE Chest</td>
+          <td>Sibel Health Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>05/29/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233655" target="_blank" rel="noopener">K233655</a></td>
+          <td>Lingo Glucose System</td>
+          <td>Abbott</td>
+          <td>Clinical Chemistry</td>
+          <td>SAF</td>
+        </tr>
+        <tr class="odd">
+          <td>05/09/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233418" target="_blank" rel="noopener">K233418</a></td>
+          <td>Biofourmis Everion+ (G2)</td>
+          <td>Biofourmis Singapore Pte. Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="even">
+          <td>05/02/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232445" target="_blank" rel="noopener">K232445</a></td>
+          <td>CSF-4 (CSF-4)</td>
+          <td>CardiacSense</td>
+          <td>Cardiovascular</td>
+          <td>DPS</td>
+        </tr>
+        <tr class="odd">
+          <td>04/30/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233403" target="_blank" rel="noopener">K233403</a></td>
+          <td>Flexset System</td>
+          <td>Zeto, Inc.</td>
+          <td>Neurology</td>
+          <td>GWQ</td>
+        </tr>
+        <tr class="even">
+          <td>04/29/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN230052" target="_blank" rel="noopener">DEN230052</a></td>
+          <td>Eversense AP CGM System</td>
+          <td>Senseonics, Incorporated</td>
+          <td>Clinical Chemistry</td>
+          <td>SBA</td>
+        </tr>
+        <tr class="odd">
+          <td>04/23/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K240902" target="_blank" rel="noopener">K240902</a></td>
+          <td>Dexcom G7 Continuous Glucose Monitoring System</td>
+          <td>Dexcom Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="even">
+          <td>04/23/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K233537" target="_blank" rel="noopener">K233537</a></td>
+          <td>FreeStyle Libre 3 Continuous Glucose Monitoring System; FreeStyle Libre 2 Flash Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>03/22/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232548" target="_blank" rel="noopener">K232548</a></td>
+          <td>Corsano CardioWatch 287-2 System</td>
+          <td>Corsano Health B.V.</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="even">
+          <td>03/05/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K234070" target="_blank" rel="noopener">K234070</a></td>
+          <td>Stelo Glucose Biosensor System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>SAF</td>
+        </tr>
+        <tr class="odd">
+          <td>03/04/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231288" target="_blank" rel="noopener">K231288</a></td>
+          <td>Vyvo</td>
+          <td>Vyvo Technology Corp.(VT)</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>02/26/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K234133" target="_blank" rel="noopener">K234133</a></td>
+          <td>Dexcom G7 Continuous Glucose Monitoring System</td>
+          <td>Dexcom Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>02/15/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232915" target="_blank" rel="noopener">K232915</a></td>
+          <td>EpiMonitor</td>
+          <td>Empatica Srl</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="even">
+          <td>02/06/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN230041" target="_blank" rel="noopener">DEN230041</a></td>
+          <td>Sleep Apnea Feature</td>
+          <td>Samsung Electronics Co., Ltd</td>
+          <td>Anesthesiology</td>
+          <td>QZW</td>
+        </tr>
+        <tr class="odd">
+          <td>02/04/2024</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232210" target="_blank" rel="noopener">K232210</a></td>
+          <td>X-trodes System M</td>
+          <td>X-Trodes</td>
+          <td>Neurology</td>
+          <td>GWL</td>
+        </tr>
+        <tr class="even">
+          <td>12/21/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231531" target="_blank" rel="noopener">K231531</a></td>
+          <td>Pediarity&trade;</td>
+          <td>Gabi SmartCare SA</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>12/15/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223721" target="_blank" rel="noopener">K223721</a></td>
+          <td>Masimo Stork</td>
+          <td>Masimo Corporation</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>12/08/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232053" target="_blank" rel="noopener">K232053</a></td>
+          <td>SimpleSense-BP, SimpleSense-BP Software Application</td>
+          <td>Nanowear Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>11/30/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231546" target="_blank" rel="noopener">K231546</a></td>
+          <td>Somfit</td>
+          <td>Compumedics Limited</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>11/17/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232512" target="_blank" rel="noopener">K232512</a></td>
+          <td>Masimo W1</td>
+          <td>Masimo Corporation</td>
+          <td>Cardiovascular</td>
+          <td>DPS</td>
+        </tr>
+        <tr class="odd">
+          <td>10/30/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K230457" target="_blank" rel="noopener">K230457</a></td>
+          <td>Empatica Health Monitoring Platform; EmbracePlus; Empatica Care; Care Portal</td>
+          <td>Empatica S.r.l.</td>
+          <td>Cardiovascular</td>
+          <td>MWI</td>
+        </tr>
+        <tr class="even">
+          <td>08/30/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231276" target="_blank" rel="noopener">K231276</a></td>
+          <td>SmartCardia 7L Platform</td>
+          <td>SmartCardia SA</td>
+          <td>Cardiovascular</td>
+          <td>DSI</td>
+        </tr>
+        <tr class="odd">
+          <td>08/29/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K221361" target="_blank" rel="noopener">K221361</a></td>
+          <td>circul&trade; pro Ring</td>
+          <td>BodiMetrics, LLC</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>08/24/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231506" target="_blank" rel="noopener">K231506</a></td>
+          <td>Current Health System</td>
+          <td>Current Health Ltd</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="odd">
+          <td>08/23/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K230812" target="_blank" rel="noopener">K230812</a></td>
+          <td>Withings Scan Monitor 2.0</td>
+          <td>Withings</td>
+          <td>Cardiovascular</td>
+          <td>DPS</td>
+        </tr>
+        <tr class="even">
+          <td>08/18/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223539" target="_blank" rel="noopener">K223539</a></td>
+          <td>Dreem 3S</td>
+          <td>Beacon Biosignals, Inc.</td>
+          <td>Neurology</td>
+          <td>OLZ</td>
+        </tr>
+        <tr class="odd">
+          <td>08/08/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K232052" target="_blank" rel="noopener">K232052</a></td>
+          <td>Ceribell Instant EEG Headband</td>
+          <td>Ceribell, Inc.</td>
+          <td>Neurology</td>
+          <td>GXY</td>
+        </tr>
+        <tr class="even">
+          <td>07/21/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231173" target="_blank" rel="noopener">K231173</a></td>
+          <td>Irregular Rhythm Notification Feature (IRNF)</td>
+          <td>Apple Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDB</td>
+        </tr>
+        <tr class="odd">
+          <td>07/07/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223382" target="_blank" rel="noopener">K223382</a></td>
+          <td>AeviceMD</td>
+          <td>Aevice Health Pte. Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DSH</td>
+        </tr>
+        <tr class="even">
+          <td>06/23/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231532" target="_blank" rel="noopener">K231532</a></td>
+          <td>ActiGraph LEAP activity monitor (ActiGraph LEAP)</td>
+          <td>ActiGraph, LLC</td>
+          <td>Neurology</td>
+          <td>LEL</td>
+        </tr>
+        <tr class="odd">
+          <td>06/01/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223676" target="_blank" rel="noopener">K223676</a></td>
+          <td>SomniCheck</td>
+          <td>BrainMatterZ, LLC</td>
+          <td>Neurology</td>
+          <td>GWL</td>
+        </tr>
+        <tr class="even">
+          <td>05/15/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K231081" target="_blank" rel="noopener">K231081</a></td>
+          <td>Dexcom G7 Continuous Glucose Monitoring (CGM) System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>05/02/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K230292" target="_blank" rel="noopener">K230292</a></td>
+          <td>Samsung ECG Monitor Application with Irregular Heart Rhythm Notification</td>
+          <td>Samsung Electronics Co., Ltd</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="even">
+          <td>04/13/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223435" target="_blank" rel="noopener">K223435</a></td>
+          <td>FreeStyle Libre 3 Continuous Glucose Monitoring System; FreeStyle Libre 2 Flash Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>03/17/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K221772" target="_blank" rel="noopener">K221772</a></td>
+          <td>NeuroRPM</td>
+          <td>New Touch Digital Inc.</td>
+          <td>Neurology</td>
+          <td>GYD</td>
+        </tr>
+        <tr class="even">
+          <td>03/17/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223073" target="_blank" rel="noopener">K223073</a></td>
+          <td>Alio</td>
+          <td>Alio, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="odd">
+          <td>03/09/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K221816" target="_blank" rel="noopener">K221816</a></td>
+          <td>Wesper Lab</td>
+          <td>Wesper Inc.</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>03/06/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K212161" target="_blank" rel="noopener">K212161</a></td>
+          <td>Radical-7 Pulse CO-Oximeter and Accessories, Rad-97 and Accessories</td>
+          <td>Masimo Corporation</td>
+          <td>Cardiovascular</td>
+          <td>MWI</td>
+        </tr>
+        <tr class="odd">
+          <td>03/03/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K222447" target="_blank" rel="noopener">K222447</a></td>
+          <td>FreeStyle Libre 2 Flash Glucose Monitoring System; Freestyle Libre 3 Continuous Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="even">
+          <td>03/01/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K222280" target="_blank" rel="noopener">K222280</a></td>
+          <td>Bigfoot Unity&reg; Diabetes Management System</td>
+          <td>Bigfoot Biomedical, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="odd">
+          <td>02/23/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K222579" target="_blank" rel="noopener">K222579</a></td>
+          <td>Belun Sleep System BLS-100</td>
+          <td>Belun Technology Company Lim</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>02/23/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213863" target="_blank" rel="noopener">K213863</a></td>
+          <td>Everion+ System</td>
+          <td>Biofourmis Singapore Pte. Ltd</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="odd">
+          <td>02/21/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223537" target="_blank" rel="noopener">K223537</a></td>
+          <td>FreeStyle Libre 2 System, FreeStyle Libre 3 System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="even">
+          <td>02/15/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K222389" target="_blank" rel="noopener">K222389</a></td>
+          <td>ZEUS System</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQK</td>
+        </tr>
+        <tr class="odd">
+          <td>01/12/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K221774" target="_blank" rel="noopener">K221774</a></td>
+          <td>Garmin ECG App</td>
+          <td>Garmin International, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="even">
+          <td>01/11/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223931" target="_blank" rel="noopener">K223931</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring (CGM) System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>01/06/2023</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223675" target="_blank" rel="noopener">K223675</a></td>
+          <td>WatchPAT ONE (WP1)</td>
+          <td>Itamar Medical, LTD</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>12/21/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220012" target="_blank" rel="noopener">K220012</a></td>
+          <td>BresoDX1</td>
+          <td>Bresotec Inc</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>12/12/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K212957" target="_blank" rel="noopener">K212957</a></td>
+          <td>BioButton System</td>
+          <td>BiolntelliSense Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>12/07/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213919" target="_blank" rel="noopener">K213919</a></td>
+          <td>Dexcom G7 Continuous Glucose Monitoring System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>11/20/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K221282" target="_blank" rel="noopener">K221282</a></td>
+          <td>Empatica Health Monitoring Platform</td>
+          <td>Empatica S.r.l.</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>11/18/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220351" target="_blank" rel="noopener">K220351</a></td>
+          <td>Polso Watch</td>
+          <td>Chronisense Medical, Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>11/17/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220820" target="_blank" rel="noopener">K220820</a></td>
+          <td>Parky App</td>
+          <td>H2O Bilisim Yazilim</td>
+          <td>Neurology</td>
+          <td>GYD</td>
+        </tr>
+        <tr class="even">
+          <td>09/14/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K222331" target="_blank" rel="noopener">K222331</a></td>
+          <td>WatchPAT300 (WP300)</td>
+          <td>Itamar Medical, Ltd</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>07/29/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K221259" target="_blank" rel="noopener">K221259</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring (CGM) System, Dexcom G6 Glucose Program Continuous Glucose</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="even">
+          <td>07/19/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213409" target="_blank" rel="noopener">K213409</a></td>
+          <td>ZEUS System (Zio Watch)</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQK</td>
+        </tr>
+        <tr class="odd">
+          <td>07/19/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213357" target="_blank" rel="noopener">K213357</a></td>
+          <td>Study Watch with Irregular Pulse Monitor (Home), Study Watch with Irregular Pulse Monitor</td>
+          <td>Verily Life Sciences LLC</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="even">
+          <td>07/15/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220631" target="_blank" rel="noopener">K220631</a></td>
+          <td>NomadAir PMU810</td>
+          <td>Neurotronics, Inc.</td>
+          <td>Neurology</td>
+          <td>GWL</td>
+        </tr>
+        <tr class="odd">
+          <td>07/06/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213007" target="_blank" rel="noopener">K213007</a></td>
+          <td>Cerebra Sleep System</td>
+          <td>Cerebra Medical Ltd.</td>
+          <td>Neurology</td>
+          <td>OLV</td>
+        </tr>
+        <tr class="even">
+          <td>06/30/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220651" target="_blank" rel="noopener">K220651</a></td>
+          <td>Wrist Type Blood Pressure Monitor</td>
+          <td>Shenzhen Jamr Medical Technol</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>06/10/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213515" target="_blank" rel="noopener">K213515</a></td>
+          <td>WesperO2</td>
+          <td>Wesper Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>06/10/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213519" target="_blank" rel="noopener">K213519</a></td>
+          <td>Rune Labs Tremor Transducer System</td>
+          <td>Rune Labs, Inc.</td>
+          <td>Neurology</td>
+          <td>GYD</td>
+        </tr>
+        <tr class="odd">
+          <td>06/03/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213971" target="_blank" rel="noopener">K213971</a></td>
+          <td>Atrial Fibrillation History Feature</td>
+          <td>Apple Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDB</td>
+        </tr>
+        <tr class="even">
+          <td>05/26/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K213996" target="_blank" rel="noopener">K213996</a></td>
+          <td>FreeStyle Libre 3 Continuous Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="odd">
+          <td>05/26/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K212132" target="_blank" rel="noopener">K212132</a></td>
+          <td>FreeStyle Libre 3 Continuous Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="even">
+          <td>05/25/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220350" target="_blank" rel="noopener">K220350</a></td>
+          <td>KardiaMobile 6L</td>
+          <td>AliveCor, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="odd">
+          <td>04/08/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K212372" target="_blank" rel="noopener">K212372</a></td>
+          <td>Fitbit Irregular Rhythm Notifications</td>
+          <td>Fitbit Inc</td>
+          <td>Cardiovascular</td>
+          <td>QDB</td>
+        </tr>
+        <tr class="even">
+          <td>03/24/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211365" target="_blank" rel="noopener">K211365</a></td>
+          <td>Alio Medical Remote Monitoring System</td>
+          <td>Graftworx, Inc. dba Alio</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="odd">
+          <td>03/11/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211887" target="_blank" rel="noopener">K211887</a></td>
+          <td>Personal Kinetigraph (PKG) System Gen 2 Plus</td>
+          <td>GKC Manufacturing Pty Ltd</td>
+          <td>Neurology</td>
+          <td>GYD</td>
+        </tr>
+        <tr class="even">
+          <td>02/24/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K220028" target="_blank" rel="noopener">K220028</a></td>
+          <td>NightOwl</td>
+          <td>Ectosense nv</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>01/07/2022</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN210015" target="_blank" rel="noopener">DEN210015</a></td>
+          <td>Sunrise Sleep Disorder Diagnostic Aid</td>
+          <td>Sunrise</td>
+          <td>Ear Nose & Throat</td>
+          <td>QRS</td>
+        </tr>
+        <tr class="even">
+          <td>12/21/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K203343" target="_blank" rel="noopener">K203343</a></td>
+          <td>Wesper Lab</td>
+          <td>Wesper Inc.</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>11/30/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211668" target="_blank" rel="noopener">K211668</a></td>
+          <td>KardiaMobile Card</td>
+          <td>AliveCor, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="even">
+          <td>11/22/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K210943" target="_blank" rel="noopener">K210943</a></td>
+          <td>FreeStyle Libre 2 Flash Glucose Monitoring System (with FreeStyle Libre 2 App)</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="odd">
+          <td>10/22/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K212516" target="_blank" rel="noopener">K212516</a></td>
+          <td>IRNF App</td>
+          <td>Apple Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDB</td>
+        </tr>
+        <tr class="even">
+          <td>10/21/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211407" target="_blank" rel="noopener">K211407</a></td>
+          <td>Belun Ring BLR-100X</td>
+          <td>Belun Technology Company Lim</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>10/05/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201456" target="_blank" rel="noopener">K201456</a></td>
+          <td>Scan Monitor</td>
+          <td>Withings SA</td>
+          <td>Cardiovascular</td>
+          <td>DPS</td>
+        </tr>
+        <tr class="even">
+          <td>09/22/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K212160" target="_blank" rel="noopener">K212160</a></td>
+          <td>SimpleSENSE Platform</td>
+          <td>Nanowear Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="odd">
+          <td>09/03/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K210133" target="_blank" rel="noopener">K210133</a></td>
+          <td>Current Health Monitoring System Gen 2 (G2)</td>
+          <td>Current Health</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="even">
+          <td>08/30/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K210805" target="_blank" rel="noopener">K210805</a></td>
+          <td>Ceribell Instant EEG Headband</td>
+          <td>Ceribell, Inc.</td>
+          <td>Neurology</td>
+          <td>GXY</td>
+        </tr>
+        <tr class="odd">
+          <td>08/17/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K203089" target="_blank" rel="noopener">K203089</a></td>
+          <td>Dexcom G6 Glucose Program Continuous Glucose Monitoring (CGM) System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QDK</td>
+        </tr>
+        <tr class="even">
+          <td>08/11/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K211102" target="_blank" rel="noopener">K211102</a></td>
+          <td>FreeStyle Libre 2 Flash Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="odd">
+          <td>07/30/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201761" target="_blank" rel="noopener">K201761</a></td>
+          <td>FreeStyle Libre 2 Flash Glucose Monitoring System (with FreeStyle Libre 2 App)</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="even">
+          <td>07/15/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201328" target="_blank" rel="noopener">K201328</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring (CGM) System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>07/06/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K210480" target="_blank" rel="noopener">K210480</a></td>
+          <td>AcuPebble SA</td>
+          <td>Acurable Limited</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>06/30/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K210753" target="_blank" rel="noopener">K210753</a></td>
+          <td>KardiaMobile 6L</td>
+          <td>AliveCor, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="odd">
+          <td>06/16/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K210034" target="_blank" rel="noopener">K210034</a></td>
+          <td>EnsoSleep</td>
+          <td>EnsoData, Inc.</td>
+          <td>Neurology</td>
+          <td>OLZ</td>
+        </tr>
+        <tr class="even">
+          <td>06/07/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201914" target="_blank" rel="noopener">K201914</a></td>
+          <td>HRVWatch-Mini Wrist Monitor</td>
+          <td>Taiwan Scientific Corporation</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>05/21/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K202527" target="_blank" rel="noopener">K202527</a></td>
+          <td>Zio ECG Utilization Software (ZEUS) System</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQK</td>
+        </tr>
+        <tr class="even">
+          <td>05/21/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K202359" target="_blank" rel="noopener">K202359</a></td>
+          <td>Zio Monitor</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DSH</td>
+        </tr>
+        <tr class="odd">
+          <td>05/07/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K202145" target="_blank" rel="noopener">K202145</a></td>
+          <td>Bigfoot Unity Diabetes Management System</td>
+          <td>Bigfoot Biomedical, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="even">
+          <td>04/01/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K202228" target="_blank" rel="noopener">K202228</a></td>
+          <td>Omron Model BP7900 Blood Pressure Monitor + EKG</td>
+          <td>Omron Healthcare, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>02/06/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K200276" target="_blank" rel="noopener">K200276</a></td>
+          <td>SPEAC System</td>
+          <td>Brain Sentinel, Inc.</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="even">
+          <td>01/27/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K193386" target="_blank" rel="noopener">K193386</a></td>
+          <td>Wrist Electronic Sphygmomanometer</td>
+          <td>Shenzhen Changkun Technolog</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>01/25/2021</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201468" target="_blank" rel="noopener">K201468</a></td>
+          <td>Pulse Oximeter</td>
+          <td>Shenzhen Creative Industry Co.,</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>12/04/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K200876" target="_blank" rel="noopener">K200876</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring System, Dexcom G6 Glucose Program Continuous Glucose Monitor</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>11/06/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201669" target="_blank" rel="noopener">K201669</a></td>
+          <td>SimpleSENSE</td>
+          <td>Nanowear Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="even">
+          <td>10/08/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201525" target="_blank" rel="noopener">K201525</a></td>
+          <td>ECG App</td>
+          <td>Apple Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="odd">
+          <td>09/25/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201439" target="_blank" rel="noopener">K201439</a></td>
+          <td>Ventilator, Non-continuous (Respirator)</td>
+          <td>Respironics, Inc.</td>
+          <td>Anesthesiology</td>
+          <td>BZD</td>
+        </tr>
+        <tr class="even">
+          <td>09/11/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K200948" target="_blank" rel="noopener">K200948</a></td>
+          <td>Fitbit ECG App</td>
+          <td>Fitbit, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="odd">
+          <td>08/04/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K201168" target="_blank" rel="noopener">K201168</a></td>
+          <td>ECG Monitor App</td>
+          <td>Samsung Electronics Co., Ltd</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="even">
+          <td>07/12/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K193628" target="_blank" rel="noopener">K193628</a></td>
+          <td>AGE Automatic Wrist Blood Pressure Monitor</td>
+          <td>Dongguan E-Test Technology Co</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>06/12/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K193371" target="_blank" rel="noopener">K193371</a></td>
+          <td>FreeStyle Libre 2 Flash Glucose Monitoring System</td>
+          <td>Abbott Diabetes Care Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QLG</td>
+        </tr>
+        <tr class="even">
+          <td>06/01/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191620" target="_blank" rel="noopener">K191620</a></td>
+          <td>Vitls Platform</td>
+          <td>Vitls Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="odd">
+          <td>04/20/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K193343" target="_blank" rel="noopener">K193343</a></td>
+          <td>Vista Solution Monitoring Kit, Vista Solution 2 10-day Evaluation Kit, VistaTablet 2 (Boxed)</td>
+          <td>VitalConnect, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>03/06/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191031" target="_blank" rel="noopener">K191031</a></td>
+          <td>NightOwl</td>
+          <td>Ectosense nv</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>02/06/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K192757" target="_blank" rel="noopener">K192757</a></td>
+          <td>VitalPatch 5D Biosensor - single, VitalPatch 7D Biosensor - single, VitalPatch 5D Biosensor &ndash; bag of 20, VitalPatch</td>
+          <td>VitalConnect, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>01/29/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K193642" target="_blank" rel="noopener">K193642</a></td>
+          <td>Dexcom G6 Glucose Program Continuous Glucose Monitoring (CGM) System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QDK</td>
+        </tr>
+        <tr class="odd">
+          <td>01/24/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191406" target="_blank" rel="noopener">K191406</a></td>
+          <td>KardiaMobile, KardiaStation</td>
+          <td>AliveCor, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="even">
+          <td>01/17/2020</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K192415" target="_blank" rel="noopener">K192415</a></td>
+          <td>Study Watch with Irregular Pulse Monitor</td>
+          <td>Verily Life Sciences LLC</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="odd">
+          <td>12/18/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191614" target="_blank" rel="noopener">K191614</a></td>
+          <td>BioSticker System</td>
+          <td>BioIntelliSense Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>12/02/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191088" target="_blank" rel="noopener">K191088</a></td>
+          <td>Checkme O2 Pulse Oximeter</td>
+          <td>Shenzhen Viatom Technology C</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>11/13/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K192469" target="_blank" rel="noopener">K192469</a></td>
+          <td>Nox Sleep System</td>
+          <td>Nox Medical</td>
+          <td>Neurology</td>
+          <td>OLZ</td>
+        </tr>
+        <tr class="even">
+          <td>10/25/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K192787" target="_blank" rel="noopener">K192787</a></td>
+          <td>Dexcom G6 Glucose Program Continuous Glucose Monitoring (GCM) System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QDK</td>
+        </tr>
+        <tr class="odd">
+          <td>10/18/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183625" target="_blank" rel="noopener">K183625</a></td>
+          <td>SomnaPatch</td>
+          <td>Respironics, Inc.</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>10/07/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191833" target="_blank" rel="noopener">K191833</a></td>
+          <td>Dexcom G6 Pro Continuous Glucose Monitoring System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QII</td>
+        </tr>
+        <tr class="odd">
+          <td>08/28/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182401" target="_blank" rel="noopener">K182401</a></td>
+          <td>B.O.L.T Base Unit, B.O.L.T Non-Invasive Blood Pressure (NIBP) Cuff, B.O.L.T Infared Radiation Energy Technolog</td>
+          <td>AmZetta Technologies Private L</td>
+          <td>Cardiovascular</td>
+          <td>MWI</td>
+        </tr>
+        <tr class="even">
+          <td>08/23/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K190593" target="_blank" rel="noopener">K190593</a></td>
+          <td>Zio XT ECG Monitoring System, Zio AT ECG Monitoring System</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQK</td>
+        </tr>
+        <tr class="odd">
+          <td>08/22/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K190792" target="_blank" rel="noopener">K190792</a></td>
+          <td>BB-613WP</td>
+          <td>BioBeat Technologies Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>08/15/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183282" target="_blank" rel="noopener">K183282</a></td>
+          <td>Biovitals Analytics Engine</td>
+          <td>Biofourmis Singapore Pte. Ltd</td>
+          <td>Cardiovascular</td>
+          <td>PLB</td>
+        </tr>
+        <tr class="odd">
+          <td>07/12/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191272" target="_blank" rel="noopener">K191272</a></td>
+          <td>Wearable Device, Wearable Package</td>
+          <td>Current Health Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="even">
+          <td>06/28/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191450" target="_blank" rel="noopener">K191450</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring System, Dexcom G6 Glucose Program Continuous Glucose Monitor</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>06/25/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191207" target="_blank" rel="noopener">K191207</a></td>
+          <td>Guardian Angel Rx GA2001 Digital Vital Sign Monitoring System</td>
+          <td>Taiwan Aulisa Medical Devices</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>06/13/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K190133" target="_blank" rel="noopener">K190133</a></td>
+          <td>Full Automatic (NIBP) Blood Pressure Monitor-HL158UB</td>
+          <td>Health & Life Co., Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>06/07/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K190916" target="_blank" rel="noopener">K190916</a></td>
+          <td>VitalPatch 7D Biosensor - single, VitalPatch 7D Biosensor - bag of 20</td>
+          <td>VitalConnect, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>05/20/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K190134" target="_blank" rel="noopener">K190134</a></td>
+          <td>Full Automatic (NIBP) Blood Pressure Monitor-HL158TB</td>
+          <td>Health & Life Co., Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>05/11/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182180" target="_blank" rel="noopener">K182180</a></td>
+          <td>SPEAC System</td>
+          <td>Brain Sentinel, Inc.</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="even">
+          <td>05/10/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183319" target="_blank" rel="noopener">K183319</a></td>
+          <td>Triangle System</td>
+          <td>AliveCor, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="odd">
+          <td>03/27/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K190073" target="_blank" rel="noopener">K190073</a></td>
+          <td>Wearable Device, Home Package in Carry Case with Homehub, Home Package in Carry Case without Homehub</td>
+          <td>Current Health Ltd</td>
+          <td>Cardiovascular</td>
+          <td>MSX</td>
+        </tr>
+        <tr class="even">
+          <td>03/07/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182344" target="_blank" rel="noopener">K182344</a></td>
+          <td>RhythmAnalytics</td>
+          <td>Biofourmis Singapore Pte. Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DQK</td>
+        </tr>
+        <tr class="odd">
+          <td>03/07/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183078" target="_blank" rel="noopener">K183078</a></td>
+          <td>VitalConnect Platform, VitalPatch Biosensor</td>
+          <td>VitalConnect, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>03/01/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183067" target="_blank" rel="noopener">K183067</a></td>
+          <td>Guardian Angel Rx GA2000 Digital Vital Sign Monitoring System</td>
+          <td>Taiwan Aulisa Medical Devices</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="odd">
+          <td>03/01/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182822" target="_blank" rel="noopener">K182822</a></td>
+          <td>Guardian Angel Rx GA 1001 Digital Vital Sign Monitoring System</td>
+          <td>Taiwan Aulisa Medical Devices</td>
+          <td>Cardiovascular</td>
+          <td>DQA</td>
+        </tr>
+        <tr class="even">
+          <td>02/14/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183206" target="_blank" rel="noopener">K183206</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>01/17/2019</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182456" target="_blank" rel="noopener">K182456</a></td>
+          <td>Study Watch</td>
+          <td>Verily Life Sciences LLC</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="even">
+          <td>12/20/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K181861" target="_blank" rel="noopener">K181861</a></td>
+          <td>Embrace</td>
+          <td>Empatica Srl</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="odd">
+          <td>11/21/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K181996" target="_blank" rel="noopener">K181996</a></td>
+          <td>MATRx Plus</td>
+          <td>Zephyr Sleep Technologies</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>11/16/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K181709" target="_blank" rel="noopener">K181709</a></td>
+          <td>Serenity Piezo Sensor, Serenity Thermocouple Sensor</td>
+          <td>Neurotronics, Inc.</td>
+          <td>Neurology</td>
+          <td>OLV</td>
+        </tr>
+        <tr class="odd">
+          <td>11/08/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182030" target="_blank" rel="noopener">K182030</a></td>
+          <td>Faros Mobile</td>
+          <td>Bittium Biosignals Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>MLO</td>
+        </tr>
+        <tr class="even">
+          <td>10/26/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K182041" target="_blank" rel="noopener">K182041</a></td>
+          <td>Dexcom G6 Glucose Program Continuous Glucose Monitoring System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QDK</td>
+        </tr>
+        <tr class="odd">
+          <td>09/11/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN180044" target="_blank" rel="noopener">DEN180044</a></td>
+          <td>ECG App</td>
+          <td>Apple Inc</td>
+          <td>Cardiovascular</td>
+          <td>QDA</td>
+        </tr>
+        <tr class="even">
+          <td>09/11/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN180042" target="_blank" rel="noopener">DEN180042</a></td>
+          <td>Irregular Rhythm Notification Feature</td>
+          <td>Apple Inc</td>
+          <td>Cardiovascular</td>
+          <td>QDB</td>
+        </tr>
+        <tr class="odd">
+          <td>08/29/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K181502" target="_blank" rel="noopener">K181502</a></td>
+          <td>Zio AT ECG Monitoring System, ZEUS System</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DQK</td>
+        </tr>
+        <tr class="even">
+          <td>08/11/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K173248" target="_blank" rel="noopener">K173248</a></td>
+          <td>CARDIOSKIN</td>
+          <td>Bioserenity SAS</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="odd">
+          <td>06/21/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160048" target="_blank" rel="noopener">P160048</a></td>
+          <td>EVERSENSE CONTINUOUS GLUCOSE MONITORING SYSTEM</td>
+          <td>Senseonics, Incorporated</td>
+          <td>Clinical Chemistry</td>
+          <td>QCD</td>
+        </tr>
+        <tr class="even">
+          <td>05/24/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K181077" target="_blank" rel="noopener">K181077</a></td>
+          <td>ActiGraph CentrePoint Insight Watch</td>
+          <td>ActiGraph</td>
+          <td>Neurology</td>
+          <td>LEL</td>
+        </tr>
+        <tr class="odd">
+          <td>05/08/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K173510" target="_blank" rel="noopener">K173510</a></td>
+          <td>BioStamp nPoint</td>
+          <td>MC10 Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>03/27/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN170088" target="_blank" rel="noopener">DEN170088</a></td>
+          <td>Dexcom G6 Continuous Glucose Monitoring System</td>
+          <td>Dexcom, Inc.</td>
+          <td>Clinical Chemistry</td>
+          <td>QBJ</td>
+        </tr>
+        <tr class="odd">
+          <td>03/09/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K162616" target="_blank" rel="noopener">K162616</a></td>
+          <td>Wrist Type Blood Pressure Monitor</td>
+          <td>Xuzhou Yongkang Electronic Sci</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="even">
+          <td>01/26/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K162665" target="_blank" rel="noopener">K162665</a></td>
+          <td>MiCor A100 Wearable ECG Recorder</td>
+          <td>MITAC INTERNATIONAL CORP.</td>
+          <td>Cardiovascular</td>
+          <td>DPS</td>
+        </tr>
+        <tr class="odd">
+          <td>01/26/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K172935" target="_blank" rel="noopener">K172935</a></td>
+          <td>Embrace</td>
+          <td>Empatica Srl</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="even">
+          <td>01/10/2018</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K171833" target="_blank" rel="noopener">K171833</a></td>
+          <td>Digital Blood Pressure Monitor-Wrist Style</td>
+          <td>Shenzhen Combei Technology C</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>11/13/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K172703" target="_blank" rel="noopener">K172703</a></td>
+          <td>Disposable Snap Electrode</td>
+          <td>Embla Systems</td>
+          <td>Neurology</td>
+          <td>GXY</td>
+        </tr>
+        <tr class="even">
+          <td>11/02/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K163453" target="_blank" rel="noopener">K163453</a></td>
+          <td>VitalPatch&reg; VitalConnect Platform</td>
+          <td>VITAL CONNECT, INC.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="odd">
+          <td>08/23/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K171244" target="_blank" rel="noopener">K171244</a></td>
+          <td>Physiotrace</td>
+          <td>NimbleHeart, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRX</td>
+        </tr>
+        <tr class="even">
+          <td>06/02/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K163512" target="_blank" rel="noopener">K163512</a></td>
+          <td>Zio AT ECG Monitoring System</td>
+          <td>IRHYTHM TECHNOLOGIES, INC.</td>
+          <td>Cardiovascular</td>
+          <td>QYX</td>
+        </tr>
+        <tr class="odd">
+          <td>06/02/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K170973" target="_blank" rel="noopener">K170973</a></td>
+          <td>VitalWatch Software User Interface</td>
+          <td>VitalConnect, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="even">
+          <td>04/24/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K160499" target="_blank" rel="noopener">K160499</a></td>
+          <td>Apnea Risk Evaluation System (ARES), Model 620</td>
+          <td>Watermark Medical</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>02/24/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K161579" target="_blank" rel="noopener">K161579</a></td>
+          <td>Watch-PAT200U</td>
+          <td>ITAMAR MEDICAL, LTD.</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="even">
+          <td>02/16/2017</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN140033" target="_blank" rel="noopener">DEN140033</a></td>
+          <td>Companion</td>
+          <td>LGCH, INC</td>
+          <td>Neurology</td>
+          <td>POS</td>
+        </tr>
+        <tr class="odd">
+          <td>11/30/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K161431" target="_blank" rel="noopener">K161431</a></td>
+          <td>SimplECG</td>
+          <td>Nanowear Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DXH</td>
+        </tr>
+        <tr class="even">
+          <td>09/20/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K161717" target="_blank" rel="noopener">K161717</a></td>
+          <td>Personal Kinetigraph (PKG) System</td>
+          <td>GKC MANUFACTURING PTY LTD.</td>
+          <td>Neurology</td>
+          <td>GYD</td>
+        </tr>
+        <tr class="odd">
+          <td>08/01/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN140040" target="_blank" rel="noopener">DEN140040</a></td>
+          <td>Nautilus BrainPulse 1000</td>
+          <td>JAN MEDICAL, INC.</td>
+          <td>Neurology</td>
+          <td>POP</td>
+        </tr>
+        <tr class="even">
+          <td>07/26/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K153070" target="_blank" rel="noopener">K153070</a></td>
+          <td>Watch-PAT200U</td>
+          <td>ITAMAR MEDICAL, LTD.</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+        <tr class="odd">
+          <td>03/29/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K160336" target="_blank" rel="noopener">K160336</a></td>
+          <td>Full Automatic (NIBP) Blood Pressure Monitor</td>
+          <td>Health & Life Co., Ltd.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="even">
+          <td>03/04/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN140017" target="_blank" rel="noopener">DEN140017</a></td>
+          <td>SENSIMED TRIGGERFISH</td>
+          <td>SENSIMED AG</td>
+          <td>Ophthalmic</td>
+          <td>PLZ</td>
+        </tr>
+        <tr class="odd">
+          <td>01/07/2016</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K153214" target="_blank" rel="noopener">K153214</a></td>
+          <td>Full Automatic (NIBP) Blood Pressure Monitor</td>
+          <td>HEALTH & LIFE CO., LTD.</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="even">
+          <td>12/06/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K152139" target="_blank" rel="noopener">K152139</a></td>
+          <td>Vital Connect Platform, HealthPatch MD, VitalPatch</td>
+          <td>VITAL CONNECT, INC.</td>
+          <td>Cardiovascular</td>
+          <td>DRG</td>
+        </tr>
+        <tr class="odd">
+          <td>09/29/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K151576" target="_blank" rel="noopener">K151576</a></td>
+          <td>Neon EEG</td>
+          <td>Incereb Ltd</td>
+          <td>Neurology</td>
+          <td>GXY</td>
+        </tr>
+        <tr class="even">
+          <td>06/30/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K151281" target="_blank" rel="noopener">K151281</a></td>
+          <td>AGE Automatic Wrist Blood Pressure Monitor</td>
+          <td>DONGGUAN AGELESS HEALTH IN</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>06/19/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K143513" target="_blank" rel="noopener">K143513</a></td>
+          <td>ZIO SR ECG Monitoring Service</td>
+          <td>iRhythm Technologies, Inc.</td>
+          <td>Cardiovascular</td>
+          <td>DSH</td>
+        </tr>
+        <tr class="even">
+          <td>06/03/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K142159" target="_blank" rel="noopener">K142159</a></td>
+          <td>DISPOSABLE PRE-GELLED SURFACE ELECTRODE</td>
+          <td>ROCHESTER ELECTRO MEDICAL, I</td>
+          <td>Neurology</td>
+          <td>GXY</td>
+        </tr>
+        <tr class="odd">
+          <td>04/16/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K143506" target="_blank" rel="noopener">K143506</a></td>
+          <td>BIS STANDARD SENSOR,1-CHANNEL (3 ELECTRODES); BIS PEDI SENSOR,1-CHANNEL,3 ELECTRODES; BIS QUATRO</td>
+          <td>COVIDIEN</td>
+          <td>Neurology</td>
+          <td>GXY</td>
+        </tr>
+        <tr class="even">
+          <td>04/03/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K141683" target="_blank" rel="noopener">K141683</a></td>
+          <td>ELECTRONIC BLOOD PRESSURE MONITOR</td>
+          <td>SHENZHEN URION TECHNOLOGY</td>
+          <td>Cardiovascular</td>
+          <td>DXN</td>
+        </tr>
+        <tr class="odd">
+          <td>01/30/2015</td>
+          <td><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K140861" target="_blank" rel="noopener">K140861</a></td>
+          <td>SOMNOTOUCH RESP</td>
+          <td>SOMNOMEDICS GMBH</td>
+          <td>Anesthesiology</td>
+          <td>MNR</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<footer>
+  <p>
+    Data sourced from
+    <a href="https://medtechspectrum.com/news/38/24543/fda-lists-200-sensor-based-digital-health-devices-cleared-between-20142025-redefining-remote-patient-monitoring.html"
+       target="_blank" rel="noopener">MedTech Spectrum &mdash; FDA Lists 200+ sDHTs Cleared 2014&ndash;2025</a>
+    &bull;
+    Archival snapshot: May 31, 2026
+    &bull;
+    Authoritative source:
+    <a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm" target="_blank" rel="noopener">FDA 510(k) Database</a>
+  </p>
+</footer>
+
+<script>
+  const allRows = Array.from(document.querySelectorAll('#tableBody tr'));
+  const totalCount = allRows.length;
+
+  function getPanelClass(panel) {
+    const p = panel.toLowerCase();
+    if (p.includes('cardiovascular'))  return 'panel-cardiovascular';
+    if (p.includes('clinical'))        return 'panel-clinical';
+    if (p.includes('neurology'))       return 'panel-neurology';
+    if (p.includes('anesthesiology'))  return 'panel-anesthesiology';
+    if (p.includes('radiology'))       return 'panel-radiology';
+    if (p.includes('ophthalmic'))      return 'panel-ophthalmic';
+    if (p.includes('general') || p.includes('plastic')) return 'panel-general';
+    return 'panel-default';
+  }
+
+  // Decorate panel and product code cells
+  allRows.forEach(row => {
+    const panelCell = row.cells[4];
+    if (panelCell) {
+      const text = panelCell.textContent.trim();
+      panelCell.innerHTML = '<span class="panel-tag ' + getPanelClass(text) + '">' + text + '</span>';
+    }
+    const codeCell = row.cells[5];
+    if (codeCell) codeCell.classList.add('product-code');
+  });
+
+  function filterTable() {
+    const query = document.getElementById('searchInput').value.toLowerCase();
+    const panel = document.getElementById('panelFilter').value.toLowerCase();
+    let visible = 0;
+
+    allRows.forEach(row => {
+      const text = row.textContent.toLowerCase();
+      const rowPanel = row.cells[4] ? row.cells[4].textContent.toLowerCase() : '';
+      const show = (!query || text.includes(query)) && (!panel || rowPanel.includes(panel));
+      row.classList.toggle('hidden', !show);
+      if (show) {
+        row.classList.remove('odd', 'even');
+        row.classList.add(visible % 2 === 0 ? 'odd' : 'even');
+        visible++;
+      }
+    });
+
+    document.getElementById('rowCount').textContent =
+      'Showing ' + visible + ' of ' + totalCount + ' devices';
+  }
+
+  let sortCol = 0;
+  let sortAsc = false;
+
+  function sortTable(col) {
+    const headers = document.querySelectorAll('thead th');
+    headers.forEach(h => h.classList.remove('sort-asc', 'sort-desc'));
+
+    if (sortCol === col) {
+      sortAsc = !sortAsc;
+    } else {
+      sortCol = col;
+      sortAsc = true;
+    }
+
+    headers[col].classList.add(sortAsc ? 'sort-asc' : 'sort-desc');
+
+    const tbody = document.getElementById('tableBody');
+    const visibleRows = Array.from(tbody.querySelectorAll('tr:not(.hidden)'));
+
+    visibleRows.sort((a, b) => {
+      const aText = a.cells[col] ? a.cells[col].textContent.trim() : '';
+      const bText = b.cells[col] ? b.cells[col].textContent.trim() : '';
+
+      if (col === 0) {
+        const parse = s => { const [m,d,y] = s.split('/'); return new Date(y, m-1, d); };
+        return sortAsc ? parse(aText) - parse(bText) : parse(bText) - parse(aText);
+      }
+      return sortAsc ? aText.localeCompare(bText) : bText.localeCompare(aText);
+    });
+
+    visibleRows.forEach(r => tbody.appendChild(r));
+  }
+</script>
+
+</body>
+</html>
